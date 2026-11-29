@@ -19,7 +19,7 @@
             "open_issues": 15,
             "owner": "doyensec",
             "repo": "inql",
-            "stars": 1816,
+            "stars": 1817,
             "topics": [
               "api-documentation-tool",
               "bugbounty",
@@ -337,7 +337,7 @@
             "open_issues": 0,
             "owner": "volkandindar",
             "repo": "agartha",
-            "stars": 412,
+            "stars": 413,
             "topics": [
               "application-security",
               "appsec",
@@ -1492,7 +1492,7 @@
                 "open_issues": 7,
                 "owner": "wagiro",
                 "repo": "BurpBounty",
-                "stars": 1813,
+                "stars": 1814,
                 "topics": [
                   "bug-bounty",
                   "bugbounty",
@@ -1567,7 +1567,7 @@
                 "open_issues": 2,
                 "owner": "RhinoSecurityLabs",
                 "repo": "IPRotate_Burp_Extension",
-                "stars": 898,
+                "stars": 899,
                 "topics": [
                   "aws-apigateway",
                   "burpsuite",
@@ -3163,7 +3163,7 @@
                 "open_issues": 0,
                 "owner": "initstring",
                 "repo": "cloud_enum",
-                "stars": 2172,
+                "stars": 2173,
                 "topics": [
                   "osint",
                   "penetration-testing"
@@ -4505,7 +4505,7 @@
                     "open_issues": 30,
                     "owner": "nccgroup",
                     "repo": "AutoRepeater",
-                    "stars": 892,
+                    "stars": 893,
                     "topics": [
                       "burp-plugin",
                       "burpsuite",
@@ -4997,7 +4997,7 @@
                     "open_issues": 0,
                     "owner": "BishopFox",
                     "repo": "GadgetProbe",
-                    "stars": 617,
+                    "stars": 618,
                     "topics": [
                       "burp-extensions",
                       "java",
@@ -7022,7 +7022,7 @@
                 "open_issues": 0,
                 "owner": "volkandindar",
                 "repo": "agartha",
-                "stars": 412,
+                "stars": 413,
                 "topics": [
                   "application-security",
                   "appsec",
@@ -8146,7 +8146,7 @@
                 "open_issues": 11,
                 "owner": "yeswehack",
                 "repo": "YesWeBurp",
-                "stars": 117,
+                "stars": 118,
                 "topics": [
                   "bugbounty",
                   "burp-extensions",
@@ -9406,7 +9406,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T16:51:06.148Z",
+    "last_updated": "2026-11-29T16:54:59.077Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of amazingly awesome Burp Extensions",
