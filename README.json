@@ -444,7 +444,7 @@
             "open_issues": 1,
             "owner": "codingo",
             "repo": "Minesweeper",
-            "stars": 204,
+            "stars": 205,
             "topics": [
               "bitcoin",
               "blacklist",
@@ -618,7 +618,7 @@
             "open_issues": 1,
             "owner": "moeinfatehi",
             "repo": "Admin-Panel_Finder",
-            "stars": 123,
+            "stars": 124,
             "topics": [
               "admin-dashboard-finder",
               "admin-finder",
@@ -834,7 +834,7 @@
             "open_issues": 9,
             "owner": "augustd",
             "repo": "burp-suite-error-message-checks",
-            "stars": 65,
+            "stars": 66,
             "topics": [
               "burp",
               "burp-extensions",
@@ -1520,7 +1520,7 @@
                 "open_issues": 4,
                 "owner": "xnl-h4ck3r",
                 "repo": "GAP-Burp-Extension",
-                "stars": 1541,
+                "stars": 1542,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:11:33.961Z"
@@ -1786,7 +1786,7 @@
                 "open_issues": 1,
                 "owner": "moeinfatehi",
                 "repo": "Backup-Finder",
-                "stars": 166,
+                "stars": 167,
                 "topics": [
                   "application-security",
                   "appsecurity",
@@ -1973,7 +1973,7 @@
                 "open_issues": 0,
                 "owner": "Anof-cyber",
                 "repo": "PyCript-WebSocket",
-                "stars": 82,
+                "stars": 83,
                 "topics": [
                   "bugbounty",
                   "burp-extensions",
@@ -3163,7 +3163,7 @@
                 "open_issues": 0,
                 "owner": "initstring",
                 "repo": "cloud_enum",
-                "stars": 2173,
+                "stars": 2174,
                 "topics": [
                   "osint",
                   "penetration-testing"
@@ -3621,7 +3621,7 @@
                 "language": "Java",
                 "license": "MIT",
                 "last_commit": "2026-02-24T06:00:40Z",
-                "open_issues": 15,
+                "open_issues": 17,
                 "owner": "CompassSecurity",
                 "repo": "SAMLRaider",
                 "stars": 453,
@@ -3990,7 +3990,7 @@
                 "open_issues": 1,
                 "owner": "moeinfatehi",
                 "repo": "Admin-Panel_Finder",
-                "stars": 123,
+                "stars": 124,
                 "topics": [
                   "admin-dashboard-finder",
                   "admin-finder",
@@ -4604,7 +4604,7 @@
                     "open_issues": 1,
                     "owner": "moeinfatehi",
                     "repo": "Admin-Panel_Finder",
-                    "stars": 123,
+                    "stars": 124,
                     "topics": [
                       "admin-dashboard-finder",
                       "admin-finder",
@@ -5146,7 +5146,7 @@
                     "open_issues": 4,
                     "owner": "xnl-h4ck3r",
                     "repo": "GAP-Burp-Extension",
-                    "stars": 1541,
+                    "stars": 1542,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:11:33.961Z"
@@ -6222,7 +6222,7 @@
                 "open_issues": 10,
                 "owner": "sleeyax",
                 "repo": "burp-awesome-tls",
-                "stars": 1919,
+                "stars": 1920,
                 "topics": [
                   "burp",
                   "burp-cloudflare-bypass",
@@ -6259,7 +6259,7 @@
                 "open_issues": 1,
                 "owner": "nccgroup",
                 "repo": "BurpSuiteHTTPSmuggler",
-                "stars": 746,
+                "stars": 747,
                 "topics": [
                   "burpsuite",
                   "burpsuite-extender",
@@ -6285,7 +6285,7 @@
                 "open_issues": 1,
                 "owner": "nccgroup",
                 "repo": "BurpSuiteHTTPSmuggler",
-                "stars": 746,
+                "stars": 747,
                 "topics": [
                   "burpsuite",
                   "burpsuite-extender",
@@ -6943,7 +6943,7 @@
                 "open_issues": 4,
                 "owner": "xnl-h4ck3r",
                 "repo": "GAP-Burp-Extension",
-                "stars": 1541,
+                "stars": 1542,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:11:33.961Z"
@@ -7463,7 +7463,7 @@
                 "open_issues": 16,
                 "owner": "whwlsfb",
                 "repo": "BurpCrypto",
-                "stars": 1653,
+                "stars": 1654,
                 "topics": [
                   "burp-extensions",
                   "burp-plugin",
@@ -7557,7 +7557,7 @@
                 "open_issues": 0,
                 "owner": "Anof-cyber",
                 "repo": "PyCript",
-                "stars": 222,
+                "stars": 223,
                 "topics": [
                   "application-security",
                   "bug-bounty",
@@ -9406,7 +9406,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T16:54:59.077Z",
+    "last_updated": "2026-11-30T21:22:55.429Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of amazingly awesome Burp Extensions",
