@@ -19,7 +19,7 @@
             "open_issues": 15,
             "owner": "doyensec",
             "repo": "inql",
-            "stars": 1817,
+            "stars": 1818,
             "topics": [
               "api-documentation-tool",
               "bugbounty",
@@ -136,7 +136,7 @@
             "open_issues": 14,
             "owner": "PortSwigger",
             "repo": "http-request-smuggler",
-            "stars": 1254,
+            "stars": 1256,
             "topics": [
               "extension"
             ]
@@ -1466,7 +1466,7 @@
                 "open_issues": 0,
                 "owner": "overspace-labs",
                 "repo": "HaE",
-                "stars": 4421,
+                "stars": 4422,
                 "topics": [
                   "bughunter",
                   "burpsuite",
@@ -1492,7 +1492,7 @@
                 "open_issues": 7,
                 "owner": "wagiro",
                 "repo": "BurpBounty",
-                "stars": 1814,
+                "stars": 1815,
                 "topics": [
                   "bug-bounty",
                   "bugbounty",
@@ -1520,7 +1520,7 @@
                 "open_issues": 4,
                 "owner": "xnl-h4ck3r",
                 "repo": "GAP-Burp-Extension",
-                "stars": 1542,
+                "stars": 1543,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:11:33.961Z"
@@ -3791,8 +3791,8 @@
                 "id": 468860328,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-08T14:58:43Z",
-                "open_issues": 2,
+                "last_commit": "2026-12-01T18:07:39Z",
+                "open_issues": 6,
                 "owner": "DolphFlynn",
                 "repo": "jwt-editor",
                 "stars": 31,
@@ -4477,7 +4477,7 @@
                     "open_issues": 11,
                     "owner": "Quitten",
                     "repo": "Autorize",
-                    "stars": 1173,
+                    "stars": 1174,
                     "topics": [
                       "application-security",
                       "authorization",
@@ -4729,11 +4729,11 @@
                     "id": 1454289971,
                     "language": "TypeScript",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-25T16:29:19Z",
-                    "open_issues": 2,
+                    "last_commit": "2026-12-01T22:53:17Z",
+                    "open_issues": 9,
                     "owner": "theasbug",
                     "repo": "reprocase",
-                    "stars": 23,
+                    "stars": 24,
                     "topics": [
                       "access-control",
                       "ai-agent",
@@ -5146,7 +5146,7 @@
                     "open_issues": 4,
                     "owner": "xnl-h4ck3r",
                     "repo": "GAP-Burp-Extension",
-                    "stars": 1542,
+                    "stars": 1543,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:11:33.961Z"
@@ -6099,7 +6099,7 @@
                     "open_issues": 46,
                     "owner": "epinna",
                     "repo": "tplmap",
-                    "stars": 4220,
+                    "stars": 4219,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:11:33.961Z"
@@ -6222,7 +6222,7 @@
                 "open_issues": 10,
                 "owner": "sleeyax",
                 "repo": "burp-awesome-tls",
-                "stars": 1920,
+                "stars": 1921,
                 "topics": [
                   "burp",
                   "burp-cloudflare-bypass",
@@ -6891,7 +6891,7 @@
                 "open_issues": 20,
                 "owner": "PortSwigger",
                 "repo": "turbo-intruder",
-                "stars": 1824,
+                "stars": 1826,
                 "topics": [
                   "extension"
                 ]
@@ -6943,7 +6943,7 @@
                 "open_issues": 4,
                 "owner": "xnl-h4ck3r",
                 "repo": "GAP-Burp-Extension",
-                "stars": 1542,
+                "stars": 1543,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:11:33.961Z"
@@ -8941,8 +8941,8 @@
                 "id": 698176149,
                 "language": "Java",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-08T14:59:58Z",
-                "open_issues": 5,
+                "last_commit": "2026-12-01T07:39:34Z",
+                "open_issues": 7,
                 "owner": "joshspindler",
                 "repo": "extensibility-helper",
                 "stars": 10,
@@ -9406,7 +9406,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T21:22:55.429Z",
+    "last_updated": "2026-12-02T05:44:29.489Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of amazingly awesome Burp Extensions",
@@ -9415,10 +9415,10 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-11-18T14:53:59Z",
-      "open_issues": 1,
+      "open_issues": 2,
       "owner": "snoopysecurity",
       "repo": "awesome-burp-extensions",
-      "stars": 3456,
+      "stars": 3457,
       "topics": []
     },
     "original_repository_sha": "1d3b1d41f6dacf3dfd59993bd8c25b2aa7e40fa8",
