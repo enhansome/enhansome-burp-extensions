@@ -19,7 +19,7 @@
             "open_issues": 15,
             "owner": "doyensec",
             "repo": "inql",
-            "stars": 1818,
+            "stars": 1819,
             "topics": [
               "api-documentation-tool",
               "bugbounty",
@@ -618,7 +618,7 @@
             "open_issues": 1,
             "owner": "moeinfatehi",
             "repo": "Admin-Panel_Finder",
-            "stars": 124,
+            "stars": 125,
             "topics": [
               "admin-dashboard-finder",
               "admin-finder",
@@ -1492,7 +1492,7 @@
                 "open_issues": 7,
                 "owner": "wagiro",
                 "repo": "BurpBounty",
-                "stars": 1815,
+                "stars": 1816,
                 "topics": [
                   "bug-bounty",
                   "bugbounty",
@@ -3388,7 +3388,7 @@
                 "open_issues": 1,
                 "owner": "PortSwigger",
                 "repo": "copy-as-python-requests",
-                "stars": 67,
+                "stars": 68,
                 "topics": [
                   "extension"
                 ]
@@ -3990,7 +3990,7 @@
                 "open_issues": 1,
                 "owner": "moeinfatehi",
                 "repo": "Admin-Panel_Finder",
-                "stars": 124,
+                "stars": 125,
                 "topics": [
                   "admin-dashboard-finder",
                   "admin-finder",
@@ -4477,7 +4477,7 @@
                     "open_issues": 11,
                     "owner": "Quitten",
                     "repo": "Autorize",
-                    "stars": 1174,
+                    "stars": 1175,
                     "topics": [
                       "application-security",
                       "authorization",
@@ -4604,7 +4604,7 @@
                     "open_issues": 1,
                     "owner": "moeinfatehi",
                     "repo": "Admin-Panel_Finder",
-                    "stars": 124,
+                    "stars": 125,
                     "topics": [
                       "admin-dashboard-finder",
                       "admin-finder",
@@ -4729,11 +4729,11 @@
                     "id": 1454289971,
                     "language": "TypeScript",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-12-01T22:53:17Z",
+                    "last_commit": "2026-12-02T16:07:02Z",
                     "open_issues": 9,
                     "owner": "theasbug",
                     "repo": "reprocase",
-                    "stars": 24,
+                    "stars": 25,
                     "topics": [
                       "access-control",
                       "ai-agent",
@@ -5272,27 +5272,6 @@
                 },
                 {
                   "node_type": "item",
-                  "title": "BeanStack - Stack-trace Fingerprinter",
-                  "description": "Java Fingerprinting using Stack Traces. Note that this extension sends potentially private stack-traces to a third party for processing.",
-                  "children": [],
-                  "repo_info": {
-                    "archived": false,
-                    "description": "X41 BeanStack - Stack Trace Fingerprinting BETA",
-                    "homepage": "https://beanstack.io",
-                    "id": 176922898,
-                    "language": "Java",
-                    "license": "Apache-2.0",
-                    "last_commit": "2025-12-03T10:30:41Z",
-                    "open_issues": 0,
-                    "owner": "x41sec",
-                    "repo": "BeanStack",
-                    "stars": 54,
-                    "topics": []
-                  },
-                  "first_seen": "2026-08-28T20:11:33.961Z"
-                },
-                {
-                  "node_type": "item",
                   "title": "CYS4-SensitiveDiscoverer",
                   "description": "CYS4-SensitiveDiscoverer is a Burp Suite tool used to extract Regular Expression or File Extension form HTTP response automatically or at the end of all tests or during the test.",
                   "children": [],
@@ -5329,6 +5308,27 @@
                     "owner": "CYS4srl",
                     "repo": "SensitiveDiscoverer",
                     "stars": 53,
+                    "topics": []
+                  },
+                  "first_seen": "2026-08-28T20:11:33.961Z"
+                },
+                {
+                  "node_type": "item",
+                  "title": "BeanStack - Stack-trace Fingerprinter",
+                  "description": "Java Fingerprinting using Stack Traces. Note that this extension sends potentially private stack-traces to a third party for processing.",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "X41 BeanStack - Stack Trace Fingerprinting BETA",
+                    "homepage": "https://beanstack.io",
+                    "id": 176922898,
+                    "language": "Java",
+                    "license": "Apache-2.0",
+                    "last_commit": "2025-12-03T10:30:41Z",
+                    "open_issues": 0,
+                    "owner": "x41sec",
+                    "repo": "BeanStack",
+                    "stars": 51,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:11:33.961Z"
@@ -6099,7 +6099,7 @@
                     "open_issues": 46,
                     "owner": "epinna",
                     "repo": "tplmap",
-                    "stars": 4219,
+                    "stars": 4221,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:11:33.961Z"
@@ -6891,7 +6891,7 @@
                 "open_issues": 20,
                 "owner": "PortSwigger",
                 "repo": "turbo-intruder",
-                "stars": 1826,
+                "stars": 1827,
                 "topics": [
                   "extension"
                 ]
@@ -8104,7 +8104,7 @@
                 "open_issues": 12,
                 "owner": "federicodotta",
                 "repo": "Brida",
-                "stars": 1904,
+                "stars": 1905,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:11:33.961Z"
@@ -8534,7 +8534,7 @@
                 "open_issues": 6,
                 "owner": "0x4D31",
                 "repo": "burpa",
-                "stars": 534,
+                "stars": 535,
                 "topics": [
                   "automation",
                   "burp",
@@ -9406,7 +9406,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T05:44:29.489Z",
+    "last_updated": "2026-12-03T10:12:11.208Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of amazingly awesome Burp Extensions",
